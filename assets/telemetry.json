@@ -1826,8 +1826,13 @@
    "level": 1
   },
   {
-   "count": 0,
+   "count": 1,
    "date": "2026-12-14",
+   "level": 1
+  },
+  {
+   "count": 0,
+   "date": "2026-12-15",
    "level": 0
   }
  ],
@@ -1965,7 +1970,7 @@
    "TypeScript": 25235
   },
   "gym_training": {
-   "HTML": 87067,
+   "HTML": 88364,
    "JavaScript": 1347
   },
   "kharcha": {
@@ -2077,5 +2082,5 @@
   "veto": 0,
   "web-app": 0
  },
- "updated": "Dec 14, 2026"
+ "updated": "Dec 15, 2026"
 }

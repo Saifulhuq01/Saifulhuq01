@@ -3,11 +3,11 @@
 
   <circle cx="44" cy="40" r="5" fill="#1a7f37"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
   <text x="60" y="45" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="15" fill="#1f2328">saifulhuq01 · telemetry</text>
-  <text x="1160" y="45" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#818b98">updated Dec 14, 2026 · refreshed daily</text>
+  <text x="1160" y="45" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#818b98">updated Dec 15, 2026 · refreshed daily</text>
 
   <rect x="32" y="70" width="1136" height="318" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
   <text x="54" y="102" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" letter-spacing="1.4" fill="#59636e">CONTRIBUTIONS · LAST 12 MONTHS</text>
-  <text x="1146" y="102" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#4f46e5">334 total</text>
+  <text x="1146" y="102" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#4f46e5">335 total</text>
 <text x="98" y="177" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#818b98">Mon</text>
 <text x="98" y="215" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#818b98">Wed</text>
 <text x="98" y="253" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#818b98">Fri</text>
@@ -389,15 +389,16 @@
 <rect x="1079" y="241" width="15" height="15" rx="3.5" fill="#ebedf0"><title>0 on Dec 11, 2026</title><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.784;1" dur="1.62s" fill="freeze"/></rect>
 <rect x="1079" y="260" width="15" height="15" rx="3.5" fill="#ebedf0"><title>0 on Dec 12, 2026</title><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.784;1" dur="1.62s" fill="freeze"/></rect>
 <rect x="1098" y="146" width="15" height="15" rx="3.5" fill="#c7d2fe"><title>1 on Dec 13, 2026</title><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.787;1" dur="1.64s" fill="freeze"/></rect>
-<rect x="1098" y="165" width="15" height="15" rx="3.5" fill="#ebedf0"><title>0 on Dec 14, 2026</title><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.787;1" dur="1.64s" fill="freeze"/></rect>
+<rect x="1098" y="165" width="15" height="15" rx="3.5" fill="#c7d2fe"><title>1 on Dec 14, 2026</title><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.787;1" dur="1.64s" fill="freeze"/></rect>
+<rect x="1098" y="184" width="15" height="15" rx="3.5" fill="#ebedf0"><title>0 on Dec 15, 2026</title><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.787;1" dur="1.64s" fill="freeze"/></rect>
 <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.722;1" dur="1.80s" fill="freeze"/>
     <rect x="54" y="314" width="262" height="56" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-    <text x="70" y="349" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2328">334</text>
+    <text x="70" y="349" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2328">335</text>
     <text x="300" y="348" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#59636e">contributions</text>
   </g>
 <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.737;1" dur="1.90s" fill="freeze"/>
     <rect x="330" y="314" width="262" height="56" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-    <text x="346" y="349" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2328">73</text>
+    <text x="346" y="349" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2328">74</text>
     <text x="577" y="348" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#59636e">active days</text>
   </g>
 <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.750;1" dur="2.00s" fill="freeze"/>
@@ -476,23 +477,23 @@
   <text x="822" y="436" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" letter-spacing="1.4" fill="#59636e">LANGUAGES</text>
   <text x="1146" y="436" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#4f46e5">excl. web &amp; app repos</text>
 <rect x="822" y="470" width="324" height="12" rx="6" fill="#ffffff"/>
-<rect x="822.0" y="470" width="111.7" height="12" fill="#b07219"><animate attributeName="width" values="0;0;111.7" keyTimes="0;0.500;1" dur="0.80s" fill="freeze"/></rect>
+<rect x="822.0" y="470" width="111.6" height="12" fill="#b07219"><animate attributeName="width" values="0;0;111.6" keyTimes="0;0.500;1" dur="0.80s" fill="freeze"/></rect>
 <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.545;1" dur="1.10s" fill="freeze"/>
     <circle cx="828" cy="517" r="5" fill="#b07219"/>
     <text x="842" y="522" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2328">Java</text>
     <text x="1146" y="522" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#59636e">34.9%</text>
   </g>
-<rect x="935.2" y="470" width="102.7" height="12" fill="#A97BFF"><animate attributeName="width" values="0;0;102.7" keyTimes="0;0.565;1" dur="0.92s" fill="freeze"/></rect>
+<rect x="935.1" y="470" width="102.6" height="12" fill="#A97BFF"><animate attributeName="width" values="0;0;102.6" keyTimes="0;0.565;1" dur="0.92s" fill="freeze"/></rect>
 <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.583;1" dur="1.20s" fill="freeze"/>
     <circle cx="828" cy="547" r="5" fill="#A97BFF"/>
     <text x="842" y="552" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2328">Kotlin</text>
-    <text x="1146" y="552" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#59636e">32.2%</text>
+    <text x="1146" y="552" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#59636e">32.1%</text>
   </g>
-<rect x="1039.4" y="470" width="52.6" height="12" fill="#e34c26"><animate attributeName="width" values="0;0;52.6" keyTimes="0;0.615;1" dur="1.04s" fill="freeze"/></rect>
+<rect x="1039.2" y="470" width="52.8" height="12" fill="#e34c26"><animate attributeName="width" values="0;0;52.8" keyTimes="0;0.615;1" dur="1.04s" fill="freeze"/></rect>
 <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.615;1" dur="1.30s" fill="freeze"/>
     <circle cx="828" cy="577" r="5" fill="#e34c26"/>
     <text x="842" y="582" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2328">HTML</text>
-    <text x="1146" y="582" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#59636e">16.7%</text>
+    <text x="1146" y="582" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#59636e">16.8%</text>
   </g>
 <rect x="1093.5" y="470" width="30.9" height="12" fill="#3178c6"><animate attributeName="width" values="0;0;30.9" keyTimes="0;0.655;1" dur="1.16s" fill="freeze"/></rect>
 <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.643;1" dur="1.40s" fill="freeze"/>
